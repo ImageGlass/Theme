@@ -12,7 +12,7 @@ Install **Bitbloom Light** alongside this pack to follow both system color modes
 
 ## Design
 
-The pack includes 35 original 16 × 16 SVG toolbar icons, a matching “ig” monogram and an illustrated 1200 × 760 WebP preview. The editable artwork is in `preview.svg`. The icons and logo use self-contained vector shapes.
+The pack includes 35 original SVG toolbar icons, a matching “ig” monogram and an illustrated 1200 × 760 WebP preview. The editable artwork is in `preview.svg`. The icons and logo use self-contained vector shapes. Each SVG fits the artwork and its strokes. ImageGlass controls the spacing between buttons.
 
 | Surface | Color |
 | --- | --- |

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><linearGradient id="XPLExitclose" x2="0%" y2="100%"><stop offset="0%" stop-color="#EC9C73"/><stop offset="100%" stop-color="#D64D36"/></linearGradient></defs>
+<g transform="translate(-18.35924933 -18.35924933) scale(6.86327078 6.86327078)"><rect x="3.1" y="3.1" width="17.8" height="17.8" rx="2" fill="url(#XPLExitclose)" stroke="#AE513A" stroke-width="0.85" stroke-linejoin="round"/><path fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="butt" stroke-linejoin="miter" d="M7 7L17 17M7 17L17 7"/></g>
+</svg>

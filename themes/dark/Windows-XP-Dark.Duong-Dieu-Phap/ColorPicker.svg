@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="128" viewBox="0 0 127 128">
+<defs><linearGradient id="XPDColorPickerpaper" x2="0%" y2="100%"><stop offset="0%" stop-color="#FCFCFF"/><stop offset="100%" stop-color="#D5DAEE"/></linearGradient></defs>
+<g transform="translate(-15.87499841 -8.23762186) scale(6.34999937 6.33663366)"><path fill="url(#XPDColorPickerpaper)" fill-rule="evenodd" d="M3 21L4.1 16.9L14.1 6.9L17 9.8L7 19.8Z" stroke="#596473" stroke-width="1" stroke-linejoin="round"/><path fill="#2784D6" fill-rule="evenodd" d="M4.2 19.6L5.3 16.9H8.3L6.3 19Z"/><path fill="none" stroke="#C6DCF7" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M14.7 9L19.7 4.1"/><path fill="none" stroke="#F3F7FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M10.6 6.7L17.2 13.3"/></g>
+</svg>

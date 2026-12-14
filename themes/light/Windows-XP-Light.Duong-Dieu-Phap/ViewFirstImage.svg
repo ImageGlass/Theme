@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs><radialGradient id="XPLViewFirstImageball" cx="32%" cy="24%" r="79%"><stop offset="0%" stop-color="#A2DE76"/><stop offset="33.3%" stop-color="#75C83D"/><stop offset="66.7%" stop-color="#42A519"/><stop offset="100%" stop-color="#34891A"/></radialGradient></defs>
+<g transform="translate(-5.81818298 -5.81818298) scale(5.81818182 5.81818182)"><circle cx="12" cy="12" r="10.7" fill="url(#XPLViewFirstImageball)" stroke="#50922D" stroke-width="0.6" stroke-linejoin="round"/><path fill="none" stroke="#FFFFFF" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" d="M5.9 6.7V17.3M14.4 7.5L9.9 12L14.4 16.5M10.2 12H18.2"/></g>
+</svg>
