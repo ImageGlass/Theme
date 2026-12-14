@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<path fill="#003D40" fill-rule="evenodd" d="M0 28H14V14H28V0H100V14H114V28H128V100H114V114H100V128H28V114H14V100H0Z"/><path fill="none" stroke="#F8CF83" stroke-width="4" stroke-linecap="butt" stroke-linejoin="miter" d="M7 34H21V21H34V7H94V21H107V34H121V94H107V107H94V121H34V107H21V94H7Z"/><path fill="#F8CF83" fill-rule="evenodd" d="M29 36l11 -11l11 11l-11 11Z"/><path fill="none" stroke="#FFF6DD" stroke-width="11" stroke-linecap="butt" stroke-linejoin="miter" d="M40 52V87M91 48V88Q91 104 75 104H60M91 67A16 16 0 1 0 59 67A16 16 0 1 0 91 67Z"/><path fill="none" stroke="#F8CF83" stroke-width="3.8" stroke-linecap="butt" stroke-linejoin="miter" d="M60 25L75 37L90 25M75 17V37"/>
+</svg>
